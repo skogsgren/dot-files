@@ -1,5 +1,7 @@
 {
-    "Fallout": "https://fallout.fm:8444/falloutfm1.ogg.m3u",
+    "Fallout: Galaxy News": "https://stations.fallout.radio/listen/fallout_3_-_galaxy_news_radio/radio.mp3",
+    "Fallout: New Vegas": "https://stations.fallout.radio/listen/fallout_new_vegas_-_mojave_music_radio/radio.mp3",
+    "Fallout: Diamond City": "https://stations.fallout.radio/listen/fallout_4_-_diamond_city_radio/radio.mp3",
     "LoFi 24/7": "http://usa9.fastcast4u.com/proxy/jamz?mp=/1",
     "LoFi Girl": "https://www.youtube.com/watch?v=jfKfPfyJRdk",
     "SomaFM Boot Liquor": "https://somafm.com/bootliquor130.pls",
