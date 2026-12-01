@@ -100,6 +100,8 @@ Plug 'fs111/pydoc.vim'
 Plug 'ojroques/vim-oscyank', {'branch': 'main'}
     vmap <C-y> <Plug>OSCYankVisual
 
+Plug 'junegunn/goyo.vim'
+
 call plug#end()
 
 " spell checker with keybinding <C-l>
