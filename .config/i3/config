@@ -93,6 +93,6 @@ bindsym $mod+Shift+less    resize shrink width 10 px or 10 ppt
 bindsym $mod+Shift+greater resize grow   width 10 px or 10 ppt
 
 bar {
-        status_command i3status
-        position top
+    status_command i3status
+    position top
 }
