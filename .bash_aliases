@@ -18,6 +18,3 @@ alias vi="vim"
 
 alias ls="ls --group-directories-first --color=auto"
 alias fd="fdfind"
-
-alias sardine="docker exec -it sardine bash"
-alias pi="docker exec -it sardine pi"

@@ -55,3 +55,7 @@ if [[ $- == *i* ]]; then
   stty susp undef
   bind '"\C-z":" fg\015"'
 fi
+
+pi() {
+    ( cd "$HOME/projects" && exec sardine pi "$@" )
+}
