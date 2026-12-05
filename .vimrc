@@ -61,7 +61,6 @@ nnoremap <CR> :noh<CR><CR>
 nnoremap Q movipgq`o
 
 Plug 'tpope/vim-sensible'  " sensible defaults
-Plug 'tpope/vim-fugitive'  " git good
 Plug 'ap/vim-css-color' " css color code preview
 Plug 'Vimjas/vim-python-pep8-indent' " correct indentation for python
 Plug 'csexton/trailertrash.vim' " trailing spaces removal/highlight
@@ -93,9 +92,6 @@ Plug 'junegunn/fzf.vim'
     nnoremap <C-k> :Buffers<CR>
     nnoremap <C-/> :BLines<CR>
     nnoremap <C-t> :Files<CR>
-
-Plug 'fs111/pydoc.vim'
-    let g:pydoc_cmd = '/usr/bin/pydoc3'
 
 Plug 'ojroques/vim-oscyank', {'branch': 'main'}
     vmap <C-y> <Plug>OSCYankVisual
